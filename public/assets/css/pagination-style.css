@@ -1,0 +1,97 @@
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.spinner-border {
+  color: #B30101;
+}
+
+.pagination-content {
+  display: flex; 
+  align-items: center;
+  gap: .25rem;
+}
+
+.pagination-content .pagination {
+  margin-bottom: 0;
+}
+
+.pagination-content a {
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: normal;
+  font-size: .875rem;
+  line-height: 1.3125rem;
+  text-align: center;
+  color: #7A7786;
+}
+
+.paginationjs .pagination li {
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F1F1F3;
+}
+.paginationjs .pagination > li:not(.active):first-child,
+.paginationjs .pagination > li:not(.active):last-child {
+  border-radius: 50%;
+}
+.paginationjs .pagination li > a {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.paginationjs .pagination li.active > a {
+  color: #F1F1F3;  
+  background-color: #B30101;
+}
+.paginationjs .pagination > li:nth-child(2) {
+  margin-left: .25rem;
+  border-top-left-radius: 50rem;
+  border-bottom-left-radius: 50rem;
+}
+.paginationjs .pagination > li:nth-last-child(2) {
+  margin-right: .25rem;
+  border-top-right-radius: 50rem;
+  border-bottom-right-radius: 50rem;
+}
+
+.paginationjs .pagination > li:not(.active):nth-child(2) {
+  padding-left: .75rem;
+}
+.paginationjs .pagination > li:not(.active):nth-last-child(2) {
+  padding-right: .75rem;
+}
+
+.paginationjs .pagination-arrows {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background-color: #F1F1F3;
+  border-radius: 50%;
+}
+.paginationjs .paginationjs-prev > a::after,
+.paginationjs .paginationjs-next > a::after {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+.paginationjs .paginationjs-prev > a::after {
+  content: url("../img/icons/pagination-prev.svg");
+}
+.paginationjs .paginationjs-prev.disabled > a::after {
+  content: url("../img/icons/pagination-prev-disabled.svg");
+}
+.paginationjs .paginationjs-next > a::after {
+  content: url("../img/icons/pagination-next.svg");
+}
+.paginationjs .paginationjs-next.disabled > a::after {
+  content: url("../img/icons/pagination-next-disabled.svg");
+}

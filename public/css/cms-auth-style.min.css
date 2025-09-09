@@ -1,0 +1,49 @@
+.logo {
+    width: 245px;
+}
+
+.form-area {
+    border-top: 1px solid #F5F5F5;
+    padding-top: 31px;
+}
+
+.main-button {
+    background: #CF2929;
+    border-radius: 10px;
+    color: #fff;
+    padding: .6em 0;
+    margin-top: 59px;
+}
+
+.main-button:hover {
+    color: #fff;
+}
+
+.custom-label {
+    color: #696F79;
+    margin-bottom: 8px;
+}
+
+.custom-link-red {
+    font-family: Raleway;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: right;
+    color: #CF2929;
+    text-decoration: none;
+  }
+  
+.custom-link-red:hover {
+    color: #CF2929;
+}
+
+.remember-text {
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 21px;
+    color: #767F82;
+}

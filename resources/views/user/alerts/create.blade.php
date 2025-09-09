@@ -1,0 +1,24 @@
+@extends('layouts.logged')
+
+@section('title', 'Criar aviso')
+
+@section('content')
+
+<h1 class="du-title-1">Criar aviso</h1>
+
+<section class="profile-form">
+
+  <div class="du-form-card card">
+    <form id="alerts-form" method="POST" action="{{ route('user.alerts.store') }}" autocomplete="off">
+      @include('user.alerts._partials.form')
+    </form>
+  </div>
+
+</section>
+
+@endsection
+
+@section('js')
+  <script src="{{ mix('/js/typeahead-input.min.js') }}"></script>
+  <script src="{{ mix('/js/user/alerts/index.min.js') }}"></script>
+@endsection
